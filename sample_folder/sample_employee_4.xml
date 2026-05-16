@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Employee>
+    <EmployeeID>1004</EmployeeID>
+    <FirstName>Grace</FirstName>
+    <LastName>Okafor</LastName>
+    <Department>Marketing</Department>
+</Employee>
